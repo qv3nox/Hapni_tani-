@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhurata të Vitit të Ri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Mirë se erdhët! Kam përgatitur për ju një ofertë të mrekullueshme! 🎁 Zgjidhni dhuratën tuaj unike, bëni një screenshot dhe përdoreni! Klikoni butonin dhe hapni surprizën tuaj tani! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Dhurata 1</button>
+    <button class="gift-button" onclick="openGift(2)">Dhurata 2</button>
+    <button class="gift-button" onclick="openGift(3)">Dhurata 3</button>
+    <button class="gift-button" onclick="openGift(4)">Dhurata 4</button>
+    <button class="gift-button" onclick="openGift(5)">Dhurata 5</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "⏳ Nëse investoni me mua brenda dy orëve të ardhshme, në fitimin tuaj përfundimtar do të shtohen +300$.",
+  2: "📈 Nëse investoni të paktën tre herë në javë, çdo tre javë unë ju shtoj +60% në fitimin përfundimtar.",
+  3: "🌟 Bonus maksimal për fillestarët: pas investimit të parë, fitimi juaj dyfishohet. Fitim ×2.",
+  4: "🎁 Depozita juaj rritet automatikisht me +50%. Kushti i vetëm: të jetë mbi minimumin e hyrjes.",
+  5: "⚡️ Aktivizohet mënyra e nisjes së shpejtë — fitimi i parë vjen shumë më shpejt se zakonisht."
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
